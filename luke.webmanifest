@@ -1,0 +1,29 @@
+{
+ "name": "Erste-Hilfe-Runde",
+ "short_name": "Erste Hilfe",
+ "lang": "de",
+ "id": "./luke.html",
+ "start_url": "./luke.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f08218",
+ "theme_color": "#f08218",
+ "icons": [
+  {
+   "src": "luke-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "luke-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "luke-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -46,4 +46,10 @@ Update|Update zur falschen Zeit;Video|Katzenvideo;Kanal|Ärmelkanal;Anfänger|An
 Schornstein|Schornsteinfeger;Zwilling|Zwillinge im Partnerlook;Hausmeister|Hausmeister im Kittel;Windel|Volle Windel;Schnuller|Schnullerkette;Teenager|Teenager ohne Handy;Dichter|Dichter ohne Stift;Erdmännchen|Erdmännchen auf der Lauer;Alpaka|Alpakawolle;Lama|Spuckendes Lama;Gorilla|Gorilla im Tutu;Stinktier|Stinktier im Auto;Piranha|Piranha im Gartenteich;Chamäleon|Chamäleon auf Konfetti;Seehund|Seehundbaby;Wellensittich|Entflogener Wellensittich;Goldfisch|Goldfischglas;Dackel|Dackelblick;Pudel|Begossener Pudel;Mops|Mops im Pullover;
 Motte|Mottenkugel;Laus|Blattlaus;Wespe|Wespennest;Hummel|Hummelflug;Glühwürmchen|Glühwürmchen im Glas;Elch|Elchtest;Rentier|Rentierschlitten;Büffel|Büffelherde;Weihnachtsmann|Weihnachtsmann im Kamin;Tanne|Tannenzapfen`;
 
-const KARTEN = [FELS, GLUT].map(s => s.split(';').map(z => z.trim().split('|')));
+// LUKE'S Erste Hilfe Kurs: nur Themen 0 bis 2.6, also alles vor der großen Mittagspause.
+const LUKE = `Hilfe|Erste Hilfe;Pflicht|Aufsichtspflicht;Gesetz|Strafgesetzbuch;Schutz|Eigenschutz;Gefahr|Gefahrenbereich;Unfall|Unfallstelle;Weste|Warnweste;Dreieck|Warndreieck;Licht|Warnblinklicht;Gasse|Rettungsgasse;
+Verband|Verbandkasten;Notruf|Notrufsäule;Feuer|Feuerwehr;Arzt|Ärztlicher Bereitschaftsdienst;Rettung|Rettungswagen;Gurt|Sicherheitsgurt;Griff|Rettungsgriff;Wärme|Wärmeerhalt;Decke|Rettungsdecke;Teddy|Teddybär;
+Ruhe|Ruhe bewahren;Bewusstsein|Bewusstseinskontrolle;Zunge|Zungenmuskulatur;Kopf|Kopf überstrecken;Atem|Atemkontrolle;Seite|Stabile Seitenlage;Sauerstoff|Sauerstoffmangel;Kreislauf|Kreislaufstillstand;Herz|Herzdruckmassage;Lunge|Herz-Lungen-Wiederbelebung;
+Brust|Brustkorb;Hand|Handballen;Takt|Taktgefühl;Mund|Mund-zu-Mund-Beatmung;Nase|Mund-zu-Nase-Beatmung;Maske|Beatmungsmaske;Defi|Defibrillator;Schock|Elektroschock;Haar|Brusthaar rasieren;Handy|Handy hängt`;
+
+const KARTEN = [FELS, GLUT, LUKE].map(s => s.split(';').map(z => z.trim().split('|')));

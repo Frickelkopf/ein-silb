@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ein Silb</title>
-<meta name="claude:search" content="Ein Silb ist ein Partyspiel für ein iPad: Begriffe nur mit einsilbigen Wörtern erklären, zwei Teams raten gegen die Sanduhr. Zeigt Karten, zählt Punkte, spielt ein Schluss-Signal und zeigt zwischen den Runden das Spielbrett. Lustiger Eiszeit-Look mit Mammut, Säbelzahnkatze und sprechenden Steinen, Meme nach jeder Runde, deutsch, 2 bis 20 Spieler. Ähnlich wie Tabu oder andere Erklärspiele.">
+<meta name="claude:search" content="Ein Silb ist ein Partyspiel für ein iPad: Begriffe nur mit einsilbigen Wörtern erklären, zwei Teams raten gegen die Sanduhr. Zeigt Karten, zählt Punkte, spielt ein Schluss-Signal und zeigt zwischen den Runden das Spielbrett. Lustiger Eiszeit-Look mit Mammut, Säbelzahnkatze und sprechenden Steinen, Meme nach jeder Runde. Mit eigenem Modus LUKE’S Erste Hilfe in Orange und 40 Kursbegriffen, deutsch, 2 bis 20 Spieler. Ähnlich wie Tabu oder andere Erklärspiele.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0f2f36">
 <meta name="description" content="Ein Silb: Begriffe nur mit einsilbigen Wörtern erklären. Ein Spiel für ein iPad und viele Leute.">
@@ -62,7 +62,12 @@ body[data-p=play] #land{opacity:.35}body[data-p=sum] #land{opacity:.6}
   <g fill="#4aa3aa"><ellipse cx="250" cy="650" rx="9" ry="5"/><ellipse cx="282" cy="638" rx="9" ry="5"/><ellipse cx="318" cy="646" rx="9" ry="5"/><ellipse cx="350" cy="634" rx="9" ry="5"/><ellipse cx="386" cy="642" rx="9" ry="5"/><ellipse cx="418" cy="632" rx="9" ry="5"/></g>
   <path d="M0 690c220-50 420-20 620 0s380 20 580-30v140H0z" fill="#0c5560"/>
 </svg>
-
+<svg id="landL" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<path transform="translate(160 190) rotate(-8) scale(1.5)" d="M-20-60h40v40h40v40H20v40h-40V20h-40v-40h40z" fill="#f69a42" opacity="1"/><path transform="translate(560 90) rotate(12) scale(0.8)" d="M-20-60h40v40h40v40H20v40h-40V20h-40v-40h40z" fill="#f69a42" opacity="1"/><path transform="translate(980 250) rotate(6) scale(2.5)" d="M-20-60h40v40h40v40H20v40h-40V20h-40v-40h40z" fill="#f69a42" opacity="1"/><path transform="translate(430 420) rotate(-14) scale(1.1)" d="M-20-60h40v40h40v40H20v40h-40V20h-40v-40h40z" fill="#f69a42" opacity="1"/><path transform="translate(760 430) rotate(8) scale(0.7)" d="M-20-60h40v40h40v40H20v40h-40V20h-40v-40h40z" fill="#f69a42" opacity="1"/>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".75"><path d="M330 120l46 78h-92zM330 146v22M330 184v1"/><circle cx="700" cy="230" r="42"/><path d="M90 470c-34-22-46-36-46-54 0-26 34-34 46-8 12-26 46-18 46 8 0 18-12 32-46 54z"/><path d="M1060 90l70-26 24 52-70 26zM1072 116l70-26"/></g><text x="700" y="243" text-anchor="middle" font-family="Bowlby,sans-serif" font-size="36" fill="#fff" opacity=".8">112</text>
+<path d="M0 610c180-56 330-36 520-6s420 34 680-30v226H0z" fill="#fff"/><path d="M0 660c220-34 460-16 640-2s380 10 560-20v162H0z" fill="#ffe3c7"/>
+<path d="M0 712h1200v88H0z" fill="#2b2b2b"/><path d="M20 758h1180" stroke="#fff" stroke-width="7" stroke-dasharray="58 42"/>
+<g class="rtw"><path d="M0 640q0-12 12-12h150l34 34 26 8q8 3 8 12v36H0z" fill="#fff" stroke="#151515" stroke-width="5" stroke-linejoin="round"/><path d="M2 688h227v13H2z" fill="#f08218"/><path d="M160 638l24 26h-24z" fill="#9ed3ec" stroke="#151515" stroke-width="4"/><path d="M132 616h26v12h-26z" fill="#2f7de0" stroke="#151515" stroke-width="4"/><path transform="translate(66 660) rotate(0) scale(0.34)" d="M-20-60h40v40h40v40H20v40h-40V20h-40v-40h40z" fill="#f08218" opacity="1"/><g fill="#151515"><circle cx="50" cy="722" r="19"/><circle cx="182" cy="722" r="19"/></g><g fill="#cfd4d8"><circle cx="50" cy="722" r="8"/><circle cx="182" cy="722" r="8"/></g></g></svg>
 <style>
 .home{min-height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:20px;max-width:1240px;margin:auto}
 .home h1{font-size:clamp(58px,10.5vw,128px);line-height:.88}
@@ -211,6 +216,27 @@ dialog .r{margin:0;padding-left:1.2em;display:block;list-style:disc}dialog .r li
 #bonk.on{display:block}
 #bonk svg{position:absolute;right:2%;bottom:4%;width:min(60vw,560px);transform-origin:92% 92%;animation:bonk .6s cubic-bezier(.5,0,.9,.6) both}
 @keyframes bonk{0%{transform:rotate(48deg)}55%{transform:rotate(-14deg)}72%{transform:rotate(-6deg)}100%{transform:rotate(-10deg);opacity:0}}
+/* ---------- LUKE'S Erste Hilfe: Orange, Weiß, Schwarz aus dem Logo, Grün vom AED-Zeichen ---------- */
+#landL{display:none;position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+body.luke{--sky:#f08218;--ink:#151515;--deep:#151515;--plum:#7b4a2b;--saf:#1c8f4d;--glut:#c8202a;--bone:#fff;--ice:#fff}
+body.luke #land{display:none}body.luke #landL{display:block}body.luke[data-p=play] #landL{opacity:.3}body.luke[data-p=play] .rtw{display:none}
+.rtw{animation:fahrt 26s linear infinite}@keyframes fahrt{from{transform:translateX(-260px)}to{transform:translateX(1900px)}}
+body.luke .t0{--td:#4b2b16}body.luke .t1{--tx:#fff;--td:#0f5a2f}body.luke .t2{--t:#fff;--tx:#151515;--td:#b85f0c}
+body.luke .btn{background:#151515;box-shadow:inset 0 3px 0 rgba(255,255,255,.22),0 6px 0 #6b3606}body.luke .btn.alt{background:#fff;box-shadow:0 6px 0 #b85f0c}body.luke .btn:disabled{background:#8d8d8d;box-shadow:0 6px 0 #6b6b6b}
+svg text,.meme svg{text-shadow:none}body.luke .btn:not(.alt):not(:disabled){outline:3px solid #fff}body.luke .btn:focus-visible{outline:4px solid #2f7de0}body.luke .held .bl{top:-15%;left:30%}body.luke .bsp p{background:#ffe3c7}body.luke path[fill="#6d2a52"]{fill:#151515}
+body.luke .btn:active{box-shadow:0 2px 0 #6b3606}
+body.luke .h3{--h:#151515}body.luke .h1{--h:#ffe3c7;--hx:#151515}body.luke .hm{--h:#c8202a}
+body.luke .slab{background:#fff;box-shadow:inset 0 0 0 5px #dcdcdc,0 10px 0 #b85f0c}
+body.luke .no{box-shadow:0 10px 0 #7c0f16}body.luke .card.got .a{background-color:#ffe3c7}body.luke .sec.eng{color:#fff;text-shadow:0 3px 0 #151515}
+body.luke .meme.na{--m1:#8fc9a5;--m2:#a5d7b7}body.luke .meme.top{--m1:#f08218;--m2:#f79a41}body.luke .meme.gut{--m1:#1c8f4d;--m2:#2ba35f}
+body.luke #flash.on{animation-name:blinkL}@keyframes blinkL{to{background:#f08218;color:#151515}}
+body.luke .home h1 span{text-shadow:0 5px 0 #fff,0 10px 0 rgba(0,0,0,.18)}body.luke .home h1{font-size:clamp(50px,8.6vw,106px)}
+body.luke .flocke{width:16px;height:16px;border-radius:0;clip-path:polygon(33% 0,67% 0,67% 33%,100% 33%,100% 67%,67% 67%,67% 100%,33% 100%,33% 67%,0 67%,0 33%,33% 33%)}
+.lg{display:inline-block;background:#fff;border-radius:18px 10px 22px 12px/12px 20px 11px 18px;padding:10px 18px;box-shadow:0 6px 0 rgba(0,0,0,.2)}.lg svg{display:block;width:clamp(200px,27vw,330px);height:auto}.top .lg{padding:6px 12px;box-shadow:none;margin-left:auto}.top .lg svg{width:clamp(130px,16vw,190px)}
+.home .lg{margin-bottom:22px}.home .lite{font-size:18px}
+.lkn{display:inline-flex;align-items:center;gap:12px}.lkn svg{width:30px;height:30px;flex:none}
+.bgr{list-style:none;display:grid!important;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))!important;gap:8px!important}.bgr li{background:#ffe3c7;border-radius:14px 8px 16px 9px;padding:8px 13px;line-height:1.25}.bgr b{display:block;font-weight:800}
+body.luke .opts fieldset>p{background:rgba(255,255,255,.65);border-radius:var(--stone2);padding:4px 4px 4px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:54px;font-weight:800}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -244,6 +270,7 @@ dialog .r{margin:0;padding-left:1.2em;display:block;list-style:disc}dialog .r li
   <g fill="#0c5560" transform="translate(66 -16) scale(1.02)"><use href="#lb"/><use href="#lb" x="30" y="-16"/><use href="#lb" x="62" y="-24"/><g transform="translate(380 0) scale(-1 1)"><use href="#lb"/><use href="#lb" x="30" y="-16"/><use href="#lb" x="62" y="-24"/></g></g>
 </symbol>
 <symbol id="bone" viewBox="0 0 200 200"><path d="M150 14c18-8 38 8 32 28 18 2 24 28 8 38-14 10-28 4-36-6L74 154c10 8 16 22 6 36-10 16-36 10-38-8-20 6-36-14-28-32-4-20 18-34 36-24L126 50c-10-16 4-38 24-36z" fill="#fff8e6" stroke="#0f2f36" stroke-width="8" stroke-linejoin="round"/></symbol>
+<symbol id="logo" viewBox="0 0 393 126"><path d="M46 5H80.500Q83 5 83 7.500V43.500H119.500Q122 43.500 122 46V80Q122 82.500 119.500 82.500H83V118.500Q83 121 80.500 121H46Q43.500 121 43.500 118.500V82.500H7.500Q5 82.500 5 80V46Q5 43.500 7.500 43.500H43.500V7.500Q43.500 5 46 5z" fill="#f08218" stroke="#111" stroke-width=".7"/><rect x="7.300" y="47" width="112.400" height="32" rx="2.500" fill="#fff" stroke="#111" stroke-width=".7"/><path d="M35.1 74.5C32.3 74.1 30.7 73.4 30.1 72.3C29.9 72.0 29.7 71.6 29.5 71.4C29.3 71.2 29.1 71.0 29.1 71.0C28.8 68.7 28.7 63.6 28.7 53.7C28.8 53.0 29.1 52.9 30.5 52.9C31.7 52.9 31.9 52.9 32.2 53.1L32.5 53.4L32.5 60.8C32.5 69.9 32.5 69.7 33.9 70.4L34.6 70.8L37.6 70.7C40.5 70.7 40.6 70.7 41.2 70.5C42.8 69.7 42.8 69.7 42.7 60.8L42.7 53.3L43.0 53.1C43.4 52.8 45.9 52.8 46.2 53.1C46.5 53.5 46.5 67.8 46.1 69.8C45.8 71.3 45.2 72.6 44.3 73.1C44.1 73.3 43.8 73.5 43.6 73.6C42.8 74.3 37.3 74.9 35.1 74.5zM104.4 74.5C101.8 74.1 100.6 73.3 99.7 71.5L99.2 70.3L99.1 68.5C99.1 66.2 99.0 66.2 101.0 66.2C102.9 66.2 102.8 66.2 102.9 68.1C103.1 70.8 103.5 71.1 108.4 71.0L111.4 70.9L111.9 70.6C112.7 70.0 112.9 69.5 112.9 68.1C112.9 65.5 112.7 65.4 106.8 65.1C103.6 64.8 103.3 64.8 102.1 64.3C99.5 63.1 98.6 59.2 100.0 55.4C100.8 53.2 102.5 52.6 107.5 52.6C111.3 52.6 113.1 52.9 114.2 53.6C115.8 54.6 116.2 55.7 116.2 58.3C116.2 59.9 116.1 60.0 114.3 60.0C112.6 59.9 112.5 59.8 112.5 58.5C112.5 56.4 111.8 56.1 107.2 56.1L104.8 56.2L104.2 56.6C103.4 57.2 103.2 57.6 103.2 58.9C103.2 61.0 103.4 61.1 108.1 61.6C113.8 62.1 113.6 62.1 114.8 62.9C117.1 64.6 117.3 70.6 115.2 72.9C113.9 74.2 112.7 74.5 108.2 74.6C106.5 74.6 104.8 74.6 104.4 74.5zM170.7 74.4C170.1 74.2 169.2 74.1 168.7 74.0C167.0 73.7 166.6 73.3 166.9 71.9C166.9 71.5 167.0 71.0 167.1 70.7C167.2 69.8 167.4 69.8 169.8 70.2C174.8 71.3 176.6 70.7 176.6 68.0C176.6 67.6 176.1 66.5 175.8 66.3C175.6 66.0 173.5 65.4 171.8 65.1C169.3 64.5 167.9 63.6 167.2 62.0C167.0 61.5 166.9 57.4 167.1 56.4C167.4 54.7 168.8 53.4 170.8 53.0C172.7 52.7 178.8 52.8 180.1 53.3C180.8 53.5 180.9 54.0 180.6 55.3C180.2 57.2 180.2 57.2 178.4 57.0C173.4 56.4 172.1 56.7 171.8 58.2C171.5 59.7 171.9 60.8 173.0 61.1C173.4 61.2 174.0 61.4 174.4 61.5C174.8 61.6 175.6 61.9 176.3 62.0C178.5 62.5 180.2 63.5 180.8 64.7C181.3 65.6 181.3 70.6 180.7 71.7C180.4 72.4 179.4 73.4 178.8 73.7C177.3 74.5 173.0 74.9 170.7 74.4zM338.3 74.2C335.6 73.6 334.2 72.2 333.4 69.6C333.1 68.8 333.2 53.5 333.4 53.3C333.8 52.9 337.4 52.9 337.7 53.2C338.0 53.5 338.0 53.6 338.0 61.0C338.0 67.7 338.0 68.6 338.2 69.0C339.1 70.9 343.1 71.0 344.3 69.2L344.7 68.4L344.7 60.9C344.7 54.3 344.8 53.4 344.9 53.3C345.3 52.9 348.7 52.9 349.1 53.3L349.4 53.6L349.4 60.7C349.4 69.8 349.3 70.4 348.2 71.9C346.3 74.3 342.3 75.2 338.3 74.2zM378.8 74.5C377.0 74.2 374.7 73.7 374.5 73.6C374.1 73.4 373.8 72.7 374.0 72.0C374.1 71.7 374.1 71.2 374.2 70.9C374.4 69.9 374.7 69.8 377.1 70.3C381.6 71.2 383.6 70.7 383.8 68.6C384.0 66.6 383.0 65.8 378.7 65.0C376.6 64.6 375.4 63.8 374.6 62.3L374.2 61.4L374.2 58.9L374.2 56.4L374.7 55.5C375.8 53.3 377.1 52.8 381.8 52.8C384.9 52.9 387.3 53.1 387.6 53.5C387.9 53.7 387.9 53.8 387.8 55.1C387.7 57.1 387.5 57.3 385.4 57.0C383.3 56.7 380.2 56.8 379.6 57.0C378.8 57.5 378.6 59.6 379.2 60.5C379.5 60.9 381.5 61.6 383.5 62.0C384.2 62.1 385.1 62.4 385.5 62.6C385.8 62.8 386.2 63.0 386.3 63.0C386.8 63.0 387.9 64.3 388.1 65.0C388.2 65.5 388.4 66.0 388.5 66.3C388.8 67.1 388.8 69.2 388.5 69.8C388.4 70.1 388.2 70.6 388.1 71.0C387.6 73.4 385.1 74.7 380.8 74.6C379.8 74.6 378.9 74.6 378.8 74.5zM65.1 74.3C64.1 74.2 63.2 74.1 63.1 74.0C62.9 74.0 60.9 72.0 58.5 69.6C56.2 67.2 54.1 65.2 54.0 65.2C53.2 65.2 53.2 65.1 53.3 69.5C53.3 74.2 53.3 73.7 53.0 74.0C52.6 74.4 50.4 74.4 50.0 74.0L49.6 73.7L49.6 63.6L49.6 53.4L50.0 53.1C50.4 52.8 52.6 52.7 53.0 53.1L53.3 53.3L53.3 57.0C53.3 60.6 53.3 60.7 53.5 60.9C54.0 61.2 54.3 61.0 55.9 59.3C60.3 54.7 61.7 53.3 62.0 53.1C62.5 52.8 66.2 52.8 66.5 53.0C66.8 53.3 66.6 53.5 63.7 56.5C57.0 63.2 57.6 62.6 57.6 63.2C57.6 63.5 64.7 70.7 67.1 72.9C67.5 73.2 67.8 73.6 67.8 73.7C67.8 74.0 67.4 74.4 67.1 74.4C67.0 74.3 66.1 74.3 65.1 74.3zM13.6 74.0L13.2 73.7L13.3 63.6C13.3 58.0 13.3 53.4 13.3 53.3C13.7 52.8 16.4 52.7 16.8 53.1C17.0 53.3 17.0 54.1 17.0 61.8C17.1 69.9 17.1 70.2 17.3 70.5C17.5 70.7 17.6 70.8 22.6 70.8L27.6 70.8L28.1 71.2C28.8 71.9 28.7 73.7 28.0 74.1C27.3 74.4 14.0 74.3 13.6 74.0zM69.8 74.1C69.3 73.9 69.3 73.7 69.3 63.4L69.3 53.4L69.6 53.1C70.1 52.8 84.5 52.7 84.8 53.1C85.1 53.5 85.1 55.7 84.7 56.2L84.5 56.5L79.1 56.5C75.8 56.5 73.6 56.5 73.5 56.6C72.9 56.9 72.8 60.6 73.3 61.2L73.6 61.4L78.9 61.5L84.2 61.5L84.5 61.8C84.8 62.3 84.9 64.5 84.5 64.8C84.4 64.9 83.3 64.9 78.9 65.0C74.0 65.1 73.5 65.1 73.3 65.3C73.0 65.5 72.9 69.1 73.1 70.0C73.3 70.8 73.3 70.8 79.1 70.8C85.6 70.8 85.0 70.6 85.0 72.5C85.0 73.4 84.9 73.8 84.8 74.0L84.6 74.2L77.3 74.2C73.3 74.2 69.9 74.2 69.8 74.1zM129.3 74.0C129.1 73.8 129.1 73.1 129.1 63.6L129.1 53.4L129.4 53.2C129.7 53.0 141.2 52.9 142.0 53.1C142.5 53.3 142.5 53.5 142.6 55.0C142.6 57.2 142.9 57.1 138.1 57.1C133.6 57.1 134.0 57.0 133.9 58.8C133.8 60.4 133.9 60.9 134.3 61.1C134.4 61.1 136.1 61.2 138.0 61.2L141.4 61.2L141.6 61.5C142.0 61.9 142.0 64.6 141.6 65.0L141.4 65.3L138.0 65.3C133.6 65.2 133.8 65.1 133.8 68.1C133.8 70.3 133.5 70.1 138.1 70.1C141.9 70.1 142.3 70.2 142.4 70.7C142.7 71.9 142.6 73.5 142.3 73.8L142.0 74.2L135.8 74.2C129.8 74.3 129.5 74.2 129.3 74.0zM146.8 74.1C146.3 73.9 146.3 73.9 146.3 63.6C146.2 54.0 146.3 53.7 146.5 53.4L146.7 53.1L151.1 53.0C156.7 53.0 157.9 53.1 159.3 53.7C161.8 54.8 162.5 56.5 162.3 61.1C162.2 64.2 162.0 64.8 160.4 66.3C159.4 67.3 159.4 67.5 160.2 68.4C160.5 68.8 160.9 69.3 161.1 69.6C161.2 69.8 161.7 70.5 162.0 70.9C162.4 71.4 162.7 72.0 162.8 72.1C163.0 72.3 163.2 72.6 163.5 72.9C163.9 73.4 164.0 73.9 163.7 74.1C163.6 74.2 162.6 74.2 161.5 74.2C159.0 74.3 158.6 74.1 158.0 73.3C157.7 72.7 157.1 72.0 155.9 70.3C155.7 70.0 155.3 69.3 155.0 68.9C154.1 67.7 153.3 67.5 151.5 67.8C151.1 67.9 151.0 68.4 151.0 71.2C151.1 74.5 151.2 74.3 148.8 74.2C147.9 74.2 146.9 74.2 146.8 74.1zM189.1 73.9C188.9 73.6 188.9 73.5 188.9 65.9C188.9 61.7 188.9 58.1 188.9 57.9C188.9 57.2 188.6 57.1 186.0 57.1C182.9 57.1 183.0 57.2 183.0 55.0C183.1 52.8 182.1 53.0 191.2 53.0C200.3 53.0 199.4 52.8 199.4 55.0C199.4 57.2 199.5 57.1 196.5 57.1C195.3 57.1 194.3 57.2 194.1 57.2C193.6 57.5 193.6 57.9 193.6 65.9C193.6 70.1 193.6 73.7 193.6 73.8C193.4 74.1 192.8 74.2 191.1 74.2C189.4 74.2 189.4 74.2 189.1 73.9zM202.2 74.0C201.9 73.6 201.9 53.6 202.3 53.2C202.5 53.0 202.6 53.0 208.8 53.0L215.0 53.1L215.2 53.3C215.4 53.6 215.5 53.9 215.5 55.1C215.5 57.2 215.9 57.1 211.1 57.1C206.5 57.1 206.9 57.0 206.8 58.8C206.7 60.3 206.8 60.8 207.2 61.0C207.4 61.1 208.5 61.2 210.9 61.2C215.1 61.2 214.8 61.1 214.9 62.9C214.9 65.4 215.1 65.4 210.8 65.3C207.3 65.2 207.2 65.3 206.9 65.9C206.6 66.6 206.7 69.4 207.0 69.8L207.3 70.1L211.1 70.1L214.9 70.1L215.2 70.4C215.5 70.7 215.5 70.8 215.5 72.1C215.5 74.4 216.1 74.2 208.6 74.2C202.7 74.2 202.5 74.2 202.2 74.0zM226.4 74.0L226.1 73.8L226.1 63.6L226.1 53.4L226.4 53.2C226.8 52.9 230.4 52.9 230.7 53.3C230.8 53.5 230.9 54.2 230.9 57.2C230.9 60.9 230.9 61.4 231.4 61.5C231.8 61.7 237.1 61.6 237.4 61.5C238.0 61.2 238.0 61.0 238.0 57.1L238.0 53.4L238.3 53.2C238.8 52.9 242.1 53.0 242.5 53.3L242.8 53.5L242.8 63.6L242.8 73.7L242.5 73.9C242.3 74.2 242.0 74.2 240.3 74.2C237.7 74.3 238.0 74.7 238.0 70.0L238.0 66.3L237.7 66.0C237.2 65.6 231.5 65.6 231.1 66.0C230.9 66.2 230.9 66.4 230.9 70.0C230.9 74.7 231.1 74.2 228.5 74.2C226.9 74.2 226.6 74.2 226.4 74.0zM247.6 74.2C247.1 74.0 247.1 74.1 247.1 63.6C247.1 55.1 247.2 53.5 247.3 53.3C247.6 52.9 251.2 52.9 251.6 53.2L251.9 53.4L251.9 63.6L251.9 73.8L251.6 74.0C251.4 74.2 248.2 74.4 247.6 74.2zM256.9 74.1C256.3 73.9 256.4 74.2 256.4 63.7C256.4 58.2 256.4 53.6 256.4 53.5C256.6 53.1 257.2 53.0 258.9 53.0C261.3 53.0 261.1 51.9 261.1 61.5L261.1 69.7L261.4 69.9C261.6 70.1 262.0 70.1 265.3 70.1C270.0 70.1 269.7 70.0 269.7 72.2C269.8 74.4 270.5 74.2 263.2 74.2C259.9 74.2 257.1 74.2 256.9 74.1zM272.9 74.0L272.6 73.7L272.6 63.7C272.6 53.0 272.6 53.4 273.1 53.1C273.6 52.9 285.5 52.9 285.8 53.2C286.0 53.3 286.1 53.5 286.1 55.0C286.1 57.3 286.5 57.1 281.7 57.1L277.9 57.1L277.6 57.4C277.1 57.9 277.1 61.2 277.5 61.6C277.8 61.9 277.6 61.9 281.6 61.9C285.6 61.9 285.5 61.8 285.5 64.1C285.4 66.1 285.7 66.0 281.4 66.0C278.0 66.0 277.6 66.0 277.3 66.4C277.3 66.5 277.3 68.2 277.3 70.1L277.2 73.6L276.9 73.9C276.5 74.4 273.5 74.4 272.9 74.0zM289.8 74.1C289.2 73.9 289.2 73.9 289.2 63.5L289.2 53.5L289.5 53.3C289.8 53.1 290.1 53.1 296.0 53.0L302.3 53.0L302.5 53.3C303.0 53.7 303.0 56.4 302.6 56.8L302.3 57.1L298.5 57.1C293.7 57.1 294.1 57.0 294.0 59.1C294.0 60.4 294.0 60.6 294.2 60.9L294.5 61.2L298.0 61.2C302.3 61.1 302.0 61.0 302.1 63.0C302.1 64.5 301.9 65.2 301.6 65.3C301.5 65.3 299.9 65.3 298.0 65.3C293.7 65.3 294.1 65.1 294.0 67.7C294.0 69.5 294.0 69.5 294.3 69.8L294.6 70.1L298.5 70.1L302.4 70.1L302.6 70.4C303.0 71.0 303.0 73.5 302.6 74.0L302.3 74.2L296.2 74.2C292.8 74.2 289.9 74.2 289.8 74.1zM314.0 74.2C313.3 73.9 313.4 74.6 313.4 63.6L313.4 53.5L313.6 53.3C314.1 52.9 317.5 52.9 317.9 53.2C318.1 53.5 318.1 53.7 318.1 63.5C318.1 75.6 318.4 74.3 315.9 74.2C315.0 74.2 314.1 74.2 314.0 74.2zM325.0 73.7C324.7 73.5 324.3 72.9 324.1 72.5C323.9 72.0 323.6 71.6 323.5 71.5C323.5 71.4 323.2 70.9 323.0 70.5C322.8 70.1 322.6 69.7 322.5 69.7C322.4 69.6 322.2 69.3 322.0 68.9C321.9 68.5 321.6 68.1 321.5 67.9C321.4 67.8 321.2 67.5 321.1 67.2C320.9 66.9 320.7 66.5 320.6 66.3C320.4 66.1 320.1 65.6 320.0 65.2C319.8 64.9 319.5 64.4 319.4 64.2C319.0 63.7 319.0 63.1 319.4 62.5C319.8 62.0 320.3 61.1 320.9 59.8C321.1 59.4 321.4 59.0 321.5 58.9C321.6 58.8 321.8 58.3 322.1 57.9C323.1 55.9 323.4 55.3 323.5 55.1C323.6 55.1 323.9 54.6 324.1 54.2C324.6 53.1 324.8 53.0 327.3 53.0C328.4 53.0 329.4 53.1 329.5 53.1C329.8 53.3 329.8 53.8 329.5 54.1C329.3 54.2 329.1 54.5 329.0 54.8C328.9 55.1 328.6 55.6 328.3 56.0C328.1 56.4 327.9 56.7 327.9 56.8C327.9 56.9 327.7 57.1 327.6 57.3C327.4 57.6 327.1 58.0 327.0 58.2C326.9 58.5 326.7 58.9 326.5 59.3C325.9 60.2 325.2 61.3 325.0 61.8C324.9 62.0 324.6 62.4 324.4 62.7C324.0 63.3 324.0 63.7 324.4 64.2C324.6 64.4 324.9 64.9 325.0 65.2C325.2 65.6 325.4 65.9 325.5 65.9C325.6 66.0 325.8 66.3 326.0 66.7C326.7 67.9 327.4 69.2 327.6 69.4C327.6 69.5 327.8 69.8 328.0 70.1C328.1 70.4 328.4 70.9 328.6 71.2C328.8 71.4 329.0 71.7 329.0 71.8C329.0 71.9 329.2 72.2 329.5 72.6C330.0 73.2 330.2 73.8 329.9 74.1C329.7 74.2 329.1 74.2 327.6 74.2L325.5 74.2L325.0 73.7zM353.9 74.0L353.6 73.7L353.6 63.7C353.6 58.2 353.6 53.6 353.6 53.5C353.6 53.1 354.2 53.0 358.7 53.0C364.3 53.0 365.1 53.1 366.6 53.7C368.9 54.8 369.5 56.1 369.6 60.1C369.7 63.5 369.3 64.7 367.8 66.1C366.6 67.2 366.6 67.5 367.5 68.6C367.7 68.8 368.0 69.2 368.2 69.4C368.3 69.6 368.6 70.2 368.9 70.6C369.2 71.0 369.6 71.5 369.7 71.7C369.8 71.9 370.2 72.3 370.5 72.6C371.7 74.0 371.4 74.2 368.6 74.2C366.0 74.2 365.8 74.2 365.0 72.9C364.7 72.5 364.3 71.8 363.9 71.4C363.2 70.4 362.7 69.7 362.1 68.8C361.4 67.8 360.5 67.5 359.0 67.8C358.2 67.9 358.2 68.1 358.2 71.0L358.3 73.6L358.0 73.9C357.5 74.4 354.5 74.4 353.9 74.0zM156.2 63.4C157.3 63.0 157.7 62.2 157.7 60.2C157.7 57.7 157.1 57.1 153.8 57.1C150.9 57.1 151.1 56.9 151.0 60.1C151.0 63.8 150.8 63.6 153.6 63.6C155.1 63.6 155.7 63.6 156.2 63.4zM363.6 63.3C364.7 62.7 364.9 62.4 364.9 60.4C364.9 58.6 364.8 58.3 364.1 57.8C363.3 57.1 363.3 57.1 361.0 57.1C358.1 57.1 358.3 56.9 358.2 60.0C358.1 63.7 358.1 63.6 361.0 63.6C362.9 63.6 363.0 63.6 363.6 63.3zM89.1 58.5C88.3 58.4 88.3 58.0 89.0 56.9C89.3 56.4 89.7 55.7 89.9 55.3C90.1 55.0 90.4 54.5 90.5 54.4C90.6 54.3 90.9 53.9 91.0 53.6C91.6 52.5 92.1 52.2 93.6 52.2C95.6 52.2 95.8 52.6 94.6 54.0C94.3 54.3 93.8 54.9 93.6 55.3C93.3 55.6 92.8 56.2 92.5 56.6C92.3 56.9 92.0 57.3 91.9 57.5C91.8 57.6 91.4 57.9 91.1 58.2C90.4 58.6 90.3 58.7 89.1 58.5z" fill="#111" fill-rule="evenodd"/></symbol>
 </defs></svg>
 
 <main id="app"></main>
@@ -257,10 +284,13 @@ dialog .r{margin:0;padding-left:1.2em;display:block;list-style:disc}dialog .r li
 const $=s=>document.querySelector(s), app=$('#app'), dlg=$('#dlg');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('einsilb.'+k))??d}catch{return d}};
-const store=(k,v)=>{try{localStorage.setItem('einsilb.'+k,JSON.stringify(v))}catch{}};
-const TEAM=['Team Mammut','Team Säbelzahn'];
-const HOEHLE='Urk Zogg Bonk Mog Grumm Schlonk Wumm Krax Flint Tark Rumms Ugg Dorn Knurr Hork Pock Zack Brumm Gorm Schnauf'.split(' ');
+// Zwei Modi: normal und LUKE'S Erste Hilfe (L). Jeder Modus hat eigene Spielstände. luke.html startet immer im Kursmodus.
+let L=false;const FEST=/luke(\.html)?$/.test(location.pathname);
+const key=k=>'einsilb.'+(L&&!['ton','modus'].includes(k)?'luke.':'')+k;
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(key(k)))??d}catch{return d}};
+const store=(k,v)=>{try{localStorage.setItem(key(k),JSON.stringify(v))}catch{}};
+let TEAM=['Team Mammut','Team Säbelzahn'];
+let HOEHLE='Urk Zogg Bonk Mog Grumm Schlonk Wumm Krax Flint Tark Rumms Ugg Dorn Knurr Hork Pock Zack Brumm Gorm Schnauf'.split(' ');
 
 /* ---------- Ton ---------- */
 let ac,out,laut=load('ton',true);
@@ -323,15 +353,16 @@ const karten=r=>S.done.flatMap((c,t)=>plan(t).rows.includes(r)?c.map((x,i)=>({..
 const summe=c=>c.reduce((s,x)=>s+x.p,0);
 const paar=c=>KARTEN[c[0]][c[1]];
 
-function start(){
+function start(wieder){
   const m=modus(),namen=t=>A.p.filter(x=>x.t===t).map(x=>x.n);
   const t=m==='team'?[namen(0),namen(1)]:null, reps=repsVon(m);
+  if(L&&!wieder)store('gespielt',[]);
   S={m,p:A.p.map(x=>x.n),t,ref:m==='team'?namen(2)[0]||'':'',dur:A.dur,side:A.side,reps,turn:0,done:[],cards:[],cur:null,left:A.dur*1000,ph:'board',
     turns:m==='team'?2*Math.max(t[0].length,t[1].length)*reps:(m==='duo'?2:3)*reps};
   neu.clear();zeige('board');
 }
 function zieh(){
-  let w=load('gespielt',[]);const s=S.side===2?Math.random()*2|0:S.side;
+  let w=load('gespielt',[]);const s=L?2:S.side===2?Math.random()*2|0:S.side;
   const id=i=>s+'-'+i;let frei=KARTEN[s].map((_,i)=>i).filter(i=>!w.includes(id(i)));
   if(!frei.length){w=w.filter(x=>!x.startsWith(s+'-'));const jetzt=S.cards.map(x=>x.c.join('-'));frei=KARTEN[s].map((_,i)=>i).filter(i=>!jetzt.includes(id(i)))}
   const i=frei[Math.random()*frei.length|0];w.push(id(i));store('gespielt',w);
@@ -361,7 +392,15 @@ const KG={ok:auge(198,144,18,.52,4,3)+auge(322,144,18,.52,-4,3)+brau('M176 116q2
  weint:auge(198,146,18,.5,2,7)+auge(322,146,18,.5,-2,7)+brau('M172 122l46-16','M348 122l-46-16')+traene(196,164,70)+traene(324,164,70)+maul('M260 214v10M232 240q28-24 56 0'),
  schock:auge(198,142,28,.22)+auge(322,142,28,.22)+brau('M172 98q24-14 48 0','M348 98q-24-14-48 0')+`<ellipse cx="260" cy="236" rx="16" ry="20" fill="${T}"/>`,
  meh:auge(198,146,18,.5,3,5)+auge(322,146,18,.5,-3,5)+'<path d="M178 143a20 20 0 0 1 40 0zM302 143a20 20 0 0 1 40 0z" fill="#e59d18"/><path d="M174 143h48M298 143h48" stroke="#b87808" stroke-width="7" stroke-linecap="round"/>'+maul('M236 232h48')};
-const tier=(t,l='ok',kl='tier')=>`<svg class="${kl}" viewBox="0 0 520 420" aria-hidden="true"><use href="#${t?'katze':'mammut'}"/>${(t?KG:MG)[l]}</svg>`;
+// Gesichter für Teddy und Defi
+const lg=(a,b,y,my,c,w)=>{const br=(d,e)=>`<path d="${d}M${e}" stroke="${c}" stroke-width="10" fill="none" stroke-linecap="round"/>`,lid=x=>`<path d="M${x-21} ${y-1}a21 21 0 0 1 42 0z" fill="${w}"/><path d="M${x-25} ${y-1}h50" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`;return{
+ ok:auge(a,y,18,.52,3,2)+auge(b,y,18,.52,-3,2)+br(`M${a-20} ${y-30}q20-10 40 0`,`${b-20} ${y-30}q20-10 40 0`)+maul(`M230 ${my}q30 22 60 0`),
+ cool:brille((a+b)/2-98,y-22,196)+maul(`M234 ${my+2}q32 14 52-8`),
+ weint:auge(a,y,18,.5,2,6)+auge(b,y,18,.5,-2,6)+br(`M${a-22} ${y-24}l40-14`,`${b+22} ${y-24}l-40-14`)+traene(a-4,y+18,62)+traene(b+4,y+18,62)+maul(`M234 ${my+10}q26-22 52 0`),
+ schock:auge(a,y,26,.22)+auge(b,y,26,.22)+br(`M${a-22} ${y-42}q22-12 44 0`,`${b-22} ${y-42}q22-12 44 0`)+`<ellipse cx="260" cy="${my+6}" rx="14" ry="17" fill="${T}"/>`,
+ meh:auge(a,y,18,.5,3,5)+auge(b,y,18,.5,-3,5)+lid(a)+lid(b)+maul(`M238 ${my+4}h44`)}};
+const TG=lg(212,308,132,202,'#3f2310','#8f5935'),DG=lg(206,314,150,202,'#0d4826','#1c8f4d');
+const tier=(t,l='ok',kl='tier')=>`<svg class="${kl}" viewBox="0 0 520 420" aria-hidden="true"><use href="#${t?'katze':'mammut'}"/>${(L?(t?DG:TG):t?KG:MG)[l]}</svg>`;
 // Jeder Mensch ist ein Stein. Form, Farbe, Gesicht und Kopfschmuck hängen am Namen.
 const FORM=['M14 80C2 60 10 30 34 18 56 8 82 20 90 44c6 18 3 30-6 36-20 6-52 6-70 0z','M10 80C6 52 18 20 46 13c26-6 42 12 45 36 2 14 0 25-8 31-22 6-52 6-73 0z','M8 80C0 62 12 44 26 32 42 12 70 11 84 32c11 16 13 36 5 48-22 6-59 6-81 0z'];
 const FARB=['#93a8ad','#b69aad','#d3ad72','#86a98f','#c9857a','#7f98ba','#a8a58c'];
@@ -371,6 +410,14 @@ const DECK=['<path d="M28 22q4-14 10-6 4-14 12-4 6-12 12 0 8-8 10 6-20 8-44 4z" 
  '<path d="M34 18q0-6 8-6h24q8-2 8-10" fill="none" stroke="#d98f6a" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="5" r="11" fill="#6d2a52"/><path d="M50 5m-5 0a5 5 0 1 1 5 5" fill="none" stroke="#fff8e6" stroke-width="2.5"/><circle cx="75" cy="-1" r="1.8" fill="#0f2f36"/>',
  '<path d="M50 18C44 2 54-10 66-12c4 14-2 26-16 30z" fill="#4d8a4f"/><path d="M51 16Q56 2 64-8" stroke="#2f5f35" stroke-width="2" fill="none"/>',
  '<path d="M22 27q6-22 28-20 24-6 30 14-8 8-14 0-6 9-14 0-8 9-14 2-8 9-16 4z" fill="#fff"/>'];
+const DECKL=['<g transform="translate(36 -12) scale(.15)"><use href="#bone" width="200" height="200"/></g>',
+ '<path d="M50 16C34 5 33-9 42-10q6 0 8 7 2-7 8-7c9 1 8 15-8 26z" fill="#d3202a" stroke="#151515" stroke-width="2.5"/>',
+ '<path d="M44-14h12v9h9V7h-9v9H44V7h-9V-5h9z" fill="#f08218" stroke="#151515" stroke-width="2.5"/>',
+ '<path d="M40 18V-12" stroke="#151515" stroke-width="3" stroke-linecap="round"/><rect x="40" y="-13" width="30" height="17" rx="2" fill="#fff" stroke="#d3202a" stroke-width="2.5"/><text x="55" y="0" text-anchor="middle" font-family="Bowlby,sans-serif" font-size="11" fill="#151515">112</text>',
+ '<path d="M50-12c14 0 22 8 24 24H26c2-16 10-24 24-24z" fill="#e9ee2f" stroke="#151515" stroke-width="2.5"/><path d="M20 12h60" stroke="#151515" stroke-width="4" stroke-linecap="round"/>',
+ '<circle cx="41" cy="2" r="8" fill="#7b4a2b" stroke="#151515" stroke-width="2.5"/><circle cx="62" cy="2" r="8" fill="#7b4a2b" stroke="#151515" stroke-width="2.5"/><path d="M36 16q15-15 31 0z" fill="#7b4a2b" stroke="#151515" stroke-width="2.5"/>'];
+const BLAU='<path d="M26-8l-9-5M50-22v-9M74-8l9-5" stroke="#2f7de0" stroke-width="4" stroke-linecap="round"/><path d="M35 12V4q0-16 15-16T65 4v8z" fill="#2f7de0" stroke="#151515" stroke-width="3"/><path d="M42 2q1-8 8-8" stroke="#cfe3ff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 12h40v8H30z" fill="#151515"/>';
+const PFARB=['#f4c79c','#f7a65a','#9fd3b3','#a9cdec','#f2a9a9','#f3dc78','#cdbbe6'];
 const KRANZ='<path d="M20 34Q50 4 82 32" fill="none" stroke="#0c5560" stroke-width="4"/><g fill="#0c5560"><path d="M22 32q-12-4-9-16 11 3 9 16zM33 22q-8-9-1-18 8 7 1 18zM47 15q-3-12 6-17 4 11-6 17zM60 16q3-12 13-11-2 11-13 11zM72 23q7-10 16-5-5 10-16 5zM81 32q9-7 16 1-8 7-16-1z"/></g>';
 function stein(name,l='ok',schmuck){
   let h=7;for(const c of String(name))h=(h*31+c.codePointAt(0))%9973;
@@ -382,16 +429,18 @@ function stein(name,l='ok',schmuck){
    schock:auge(36,44,13,.22)+auge(66,44,13,.22)+`<ellipse cx="51" cy="69" rx="7" ry="8" fill="${T}"/>`,
    bumm:m('M31 40l11 11M42 40 31 51M59 40l11 11M70 40 59 51')+m('M38 69q4-6 8 0t8 0 8 0')+'<ellipse cx="66" cy="16" rx="11" ry="9" fill="#ee4a2f"/><path d="M61 13l5 5M66 12l-4 6" stroke="#fff8e6" stroke-width="2.5"/>'}[l];
   const d=schmuck==='kranz'?KRANZ:name===STEIN||l==='bumm'?'':DECK[(h/9|0)%6];
+  if(L){const hut=schmuck==='kranz'?BLAU:l==='bumm'?'':DECKL[(h/9|0)%6],fa=PFARB[(h/3|0)%7];
+    return`<svg class="st" viewBox="-6 -24 112 114" aria-hidden="true"><g transform="translate(0 8)">${hut}</g><rect x="0" y="26" width="100" height="58" rx="28" fill="${fa}" stroke="${T}" stroke-width="4"/><path d="M23 28h54v54H23z" fill="#fff" opacity=".62"/><g fill="${T}" opacity=".3"><circle cx="10" cy="48" r="2"/><circle cx="10" cy="62" r="2"/><circle cx="17" cy="55" r="2"/><circle cx="90" cy="48" r="2"/><circle cx="90" cy="62" r="2"/><circle cx="83" cy="55" r="2"/></g>${G}${schmuck==='knochen'?'<g transform="translate(64 44) scale(.24)"><use href="#bone" width="200" height="200"/></g>':''}</svg>`}
   return`<svg class="st" viewBox="-4 -16 108 104" aria-hidden="true"><path d="${f}" fill="${c}" stroke="${T}" stroke-width="4" stroke-linejoin="round"/><path d="M22 34Q32 22 46 21" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/><path d="M80 58l-6 6 4 7M20 66l5 4" fill="none" stroke="${T}" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round"/>${d}${G}${schmuck==='knochen'?'<g transform="translate(66 34) scale(.27)"><use href="#bone" width="200" height="200"/></g>':''}</svg>`;
 }
 const STEIN='\u0000Stein';
-const sagt=(txt,z='',l)=>`<div class="sagt">${stein(STEIN,l)}<div>${z}<q>${txt}</q></div></div>`;
+const sagt=(txt,z='',l)=>`<div class="sagt">${L?tier(0,l):stein(STEIN,l)}<div>${z}<q>${txt}</q></div></div>`;
 const strich=d=>`<path d="${d}" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
 const gesicht=p=>`<svg viewBox="0 0 60 44" aria-hidden="true">${p===3?'<path d="M4 8h52v5h-3v8q0 4-4 4H38q-4 0-4-4v-6h-8v6q0 4-4 4H11q-4 0-4-4v-8H4z" fill="currentColor"/>'+strich('M19 35q14 8 23-3'):p===1?'<circle cx="17" cy="15" r="5" fill="currentColor"/><circle cx="43" cy="15" r="5" fill="currentColor"/>'+strich('M18 34h24'):strich('M11 9l11 11M22 9 11 20M38 9l11 11M49 9 38 20M18 38q12-12 24 0')}</svg>`;
 const meme=(o,u,bild,art)=>`<figure class="meme ${art}"><b>${o}</b><b>${u}</b>${bild}</figure>`;
 
 /* ---------- Sprüche: alles nur mit einer Silbe, wie es sich gehört ---------- */
-const SPRUCH={
+let SPRUCH={
  start:['Du Mensch. Ich Tier. Wir Spiel!','Kurz ist gut. Lang ist Bonk.','Hirn an. Mund auf. Los!','Ich bin nicht dick. Das ist Fell.','Wer lang spricht, kriegt Bonk.'],
  tipp:['Au!','Hey! Lass das!','Mein Bauch ist kein Knopf!','Noch mal und ich tret dich.','Tipp doch auf Rot. Da geht was.'],
  leer:'Hier ist noch nix. Nur ich. Und ich bin Stein.',
@@ -412,6 +461,45 @@ const SPRUCH={
  na:[['Nicht gut','nicht schlecht, nur da'],['Mund ging auf','Sinn blieb drin'],['Ich hab Punkt','ich sag nicht, wie viel']],
  mies:[['Hirn war da','dann war Hirn fort'],['Der Plan war gut','der Mund war es nicht'],['Selbst der Stein','hat mehr drauf']]
 };
+const UR={TEAM,HOEHLE,SPRUCH,mammut:$('#mammut').innerHTML,katze:$('#katze').innerHTML,bone:$('#bone').innerHTML};
+const KURS={TEAM:['Team Teddy','Team Defi'],HOEHLE:'Doc Puls Blink Zapp Piep Tupf Flick Wums Tüt Mull Druck Takt Rums Gurt Helm Klack Schnapp Ping Tatz Brumm'.split(' '),
+ mammut:`<ellipse cx="260" cy="402" rx="180" ry="14" fill="#151515" opacity=".22"/>
+<g fill="#7b4a2b" stroke="#151515" stroke-width="5"><ellipse cx="186" cy="372" rx="52" ry="34"/><ellipse cx="334" cy="372" rx="52" ry="34"/><path d="M164 262c-44 8-72 42-62 74 18 20 54 6 78-22z"/><circle cx="168" cy="72" r="40"/><circle cx="352" cy="72" r="40"/></g>
+<circle cx="168" cy="74" r="20" fill="#d9a878"/><circle cx="352" cy="74" r="20" fill="#d9a878"/><ellipse cx="186" cy="376" rx="26" ry="17" fill="#d9a878"/><ellipse cx="334" cy="376" rx="26" ry="17" fill="#d9a878"/>
+<ellipse cx="260" cy="306" rx="104" ry="88" fill="#7b4a2b" stroke="#151515" stroke-width="5"/>
+<path d="M172 262c24-20 52-28 88-28s64 8 88 28c16 30 18 70 4 100-24 18-56 28-92 28s-68-10-92-28c-14-30-12-70 4-100z" fill="#e9ee2f" stroke="#151515" stroke-width="5"/><path d="M161 306h198v22H161zM208 244l-10 138M312 244l10 138" fill="#dfe3e6" stroke="#dfe3e6" stroke-width="16"/><path d="M161 306h198M161 330h198M260 236v152" stroke="#151515" stroke-width="4" fill="none"/>
+<path d="M352 268c34-16 62-40 72-66 20-4 34 12 28 32-12 38-46 72-88 84z" fill="#7b4a2b" stroke="#151515" stroke-width="5"/>
+<circle cx="450" cy="160" r="58" fill="#fff" stroke="#d3202a" stroke-width="10"/><text x="450" y="176" text-anchor="middle" font-family="Bowlby,sans-serif" font-size="44" fill="#151515">112</text>
+<path d="M260 34c70 0 118 46 118 108 0 64-50 106-118 106s-118-42-118-106C142 80 190 34 260 34z" fill="#8f5935" stroke="#151515" stroke-width="5"/>
+<ellipse cx="260" cy="194" rx="56" ry="42" fill="#d9a878"/><ellipse cx="260" cy="172" rx="21" ry="14" fill="#151515"/><ellipse cx="253" cy="168" rx="6" ry="3.500" fill="#fff"/>
+<g transform="rotate(-24 306 68)"><rect x="272" y="56" width="70" height="25" rx="12" fill="#f4c79c" stroke="#151515" stroke-width="3.500"/><path d="M293 56h28v25h-28z" fill="#fff1dd"/></g>`,katze:`<ellipse cx="260" cy="402" rx="170" ry="13" fill="#151515" opacity=".22"/>
+<path d="M128 250C70 250 54 290 62 326M392 250c58 0 74 40 66 76" fill="none" stroke="#151515" stroke-width="9" stroke-linecap="round"/>
+<g fill="#fff" stroke="#151515" stroke-width="5"><rect x="30" y="318" width="62" height="54" rx="14" transform="rotate(-8 61 345)"/><rect x="428" y="318" width="62" height="54" rx="14" transform="rotate(8 459 345)"/></g><path d="M48 345h26M446 345h26" stroke="#f08218" stroke-width="7" stroke-linecap="round"/>
+<path d="M196 66V44q0-20 20-20h88q20 0 20 20v22" fill="none" stroke="#151515" stroke-width="17"/><path d="M196 66V44q0-20 20-20h88q20 0 20 20v22" fill="none" stroke="#1c8f4d" stroke-width="8"/>
+<rect x="122" y="60" width="276" height="332" rx="38" fill="#1c8f4d" stroke="#151515" stroke-width="5"/><path d="M146 98q4-16 22-16h110" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="9" stroke-linecap="round"/>
+<path d="M260 376c-58-38-82-62-82-92 0-24 18-40 40-40 18 0 32 10 42 26 10-16 24-26 42-26 22 0 40 16 40 40 0 30-24 54-82 92z" fill="#fff" stroke="#151515" stroke-width="4"/><path d="M272 258l-34 52h20l-10 42 38-56h-21l15-38z" fill="#1c8f4d"/>
+<path d="M368 88v22M357 99h22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`,bone:`<path d="M100 18 186 166q6 14-10 16H24q-16-2-10-16z" fill="#d3202a" stroke="#151515" stroke-width="8" stroke-linejoin="round"/><path d="M100 58 152 152H48z" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M100 84v34" stroke="#151515" stroke-width="13" stroke-linecap="round"/><circle cx="100" cy="140" r="7.500" fill="#151515"/>`,
+ SPRUCH:{...SPRUCH,
+ start:['Drück fest! Drück schnell!','Ruf eins eins zwei!','Schau hin! Sprich an! Fass an!','Ich bin kein Arzt. Ich bin Bär.','Hilf mit! Nur nix tun ist falsch.'],
+ tipp:['Au!','Hey! Ich bin wach!','Ich hab Puls! Lass das!','Drück die Pupp, nicht mich!','Noch mal und ich ruf eins eins zwei.'],
+ leer:'Hier ist noch nix. Nur ich. Und ich bin Bär.',brett0:'Noch ist nix los. Mein Puls ist gut.',
+ gleich:['Gleich stark. Gleich schlau. Gleich wach.','Kein Team vorn. Bär ist froh.'],knapp:['Das ist knapp. Mein Puls geht hoch.','Ein Punkt hier, ein Punkt da. Bär schwitzt.'],
+ weit:['Da hilft nur noch ein Schock.','Ein Team liegt flach. Ruft wen an!'],mitte:['Läuft. Das Herz auch.','Noch ist nix fix.','Wer führt, hält die Pupp.'],
+ schluss:'Jetzt gilt es! Holt tief Luft!',duo:['Zwei Mensch, ein Puls. Das reicht.','Mehr Punkt! Bär will mehr!'],
+ bereit:['Denk nicht zu viel. Drück los.','Bär glaubt an dich. Ganz fest.','Wenn du nix weißt, schrei laut.','Erst Schutz für dich. Dann hilf.','Du schaffst das. Hol tief Luft.'],
+ bonk:['TÜT!','RUMS!','ZAPP!','BUMM!','WUMS!'],zeit:['Hand weg! Schock kommt!','Schluss! Sand ist durch!','Kein Wort mehr!'],
+ top:[['Hirn kriegt Luft','Herz schlägt stark'],['Erst Schutz','dann Ruhm'],['Kam. Sah.','Half.']],
+ gut:[['Puls ist da','Punkt ist da'],['Drück fest, sprich kurz','läuft bei dir'],['Klein das Wort','groß die Hilf']],
+ na:[['Er ist wach','tanzt nur nicht'],['Puls ist schwach','doch er ist da'],['Nicht gut','nicht schlecht, nur wach']],
+ mies:[['Hirn war wach','dann war es weg'],['Mund ging auf','Luft kam, Sinn nicht'],['Ruft wen an','eins eins zwei']]}};
+function modusAn(l){
+  L=l;const M=l?KURS:UR;({TEAM,HOEHLE,SPRUCH}=M);for(const k of['mammut','katze','bone'])$('#'+k).innerHTML=M[k];
+  document.body.classList.toggle('luke',l);document.querySelector('meta[name=theme-color]').content=l?'#f08218':'#0f2f36';
+  S=load('spiel',null);A=load('aufstellung',{p:[],dur:l?60:90,reps:0,side:0});neu.clear();pause=false;
+}
+const LOGO='<span class="lg"><svg viewBox="0 0 393 126" role="img" aria-label="LUKE’S Erste Hilfe Kurs"><use href="#logo"/></svg></span>';
+const um=h=>!L?h:[['der Dritte hat den Knochen','der Dritte hat das Warndreieck'],['hat immer den Knochen','hat immer das Warndreieck'],['<dt>Knochen:','<dt>Warndreieck:'],['>Höhlenname<','>Spitzname<'],['Die Höhle ist leer','Der Kursraum ist leer'],['Goldene Zunge','Goldenes Pflaster'],['Stein weint kurz','Bär weint kurz'],
+ ['<button class="lite" data-a="home">Zurück',LOGO+'<button class="lite" data-a="home">Zurück']].reduce((s,[a,b])=>s.replaceAll(a,b),h);
 const stufe=s=>s>=12?'top':s>=6?'gut':s>=1?'na':'mies',LAUNE={top:'cool',gut:'cool',na:'meh',mies:'weint'};
 
 /* ---------- Bilder ---------- */
@@ -427,9 +515,10 @@ const seg=(k,opts,v)=>`<div class="seg">${opts.map(([w,l])=>`<button data-a="${k
 /* ---------- Seiten ---------- */
 const buchst=(c,i)=>`<span aria-hidden="true" style="--r:${[-5,3,-2,4,-3,2,-6][i]}deg;--y:${[0,4,-3,2,-2,5,0][i]}px">${c}</span>`;
 const SEITE={
-home(){return`<div class="home"><div><h1 aria-label="Ein Silb">${[...'Ein'].map(buchst).join('')}<br>${[...'Silb'].map((c,i)=>buchst(c,i+3)).join('')}</h1><p class="txt">Sprich kurz, sonst haut dich wer. Ein Spiel für zwei Teams, ein iPad und einen Knochen.</p>
-<div class="acts">${S&&S.ph!=='end'?`<button class="btn" data-a="weiter">Weiterspielen</button><button class="btn alt" data-a="setup">Neues Spiel</button>`:`<button class="btn" data-a="setup">Neues Spiel</button>`}<button class="btn alt" data-a="regeln">Regeln</button></div></div>
-<button class="held" data-a="huch" aria-label="Mammut anstupsen">${tier(0)}<span class="bl">${wahl(SPRUCH.start)}</span></button></div>${Array.from({length:16},(_,i)=>`<i class="flocke" style="left:${(i*61+7)%100}%;animation-duration:${9+i*5%8}s;animation-delay:-${i*1.7}s;transform:scale(${.5+i%4*.25})"></i>`).join('')}`},
+home(){const ak=`<div class="acts">${S&&S.ph!=='end'?`<button class="btn" data-a="weiter">Weiterspielen</button><button class="btn alt" data-a="setup">Neues Spiel</button>`:`<button class="btn" data-a="setup">Neues Spiel</button>`}<button class="btn alt" data-a="regeln">Regeln</button></div>`;
+return`<div class="home"><div>${L?LOGO:''}<h1 aria-label="Ein Silb">${[...'Ein'].map(buchst).join('')}<br>${[...'Silb'].map((c,i)=>buchst(c,i+3)).join('')}</h1><p class="txt">${L?'Die Erste-Hilfe-Runde: Erklärt Begriffe aus dem Kurs, aber nur mit einsilbigen Wörtern. Alles kam schon vor der Mittagspause dran.':'Sprich kurz, sonst haut dich wer. Ein Spiel für zwei Teams, ein iPad und einen Knochen.'}</p>
+${ak}<p style="margin:22px 0 0">${L?'<button class="lite" data-a="modus" style="padding-left:0">Zum normalen Spiel</button>':`<button class="btn alt lkn" data-a="modus"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M34 2h32v32h32v32H66v32H34V66H2V34h32z" fill="#f08218" stroke="#151515" stroke-width="4"/></svg>LUKE’S Erste Hilfe</button>`}</p></div>
+<button class="held" data-a="huch" aria-label="${L?'Teddy':'Mammut'} anstupsen">${tier(0)}<span class="bl">${wahl(SPRUCH.start)}</span></button></div>${Array.from({length:16},(_,i)=>`<i class="flocke" style="left:${(i*61+7)%100}%;animation-duration:${9+i*5%8}s;animation-delay:-${i*1.7}s;transform:scale(${.5+i%4*.25})"></i>`).join('')}`},
 
 setup(){
   const m=modus(),k=A.p.length,ein=m!=='team',ref=A.p.filter(x=>x.t===2);
@@ -442,10 +531,10 @@ setup(){
 <form class="add" id="add"><input id="name" maxlength="16" placeholder="Name eintippen" aria-label="Name" autocomplete="off" autocapitalize="words" enterkeyhint="done"><button class="btn">Dazu</button><button type="button" class="btn alt" data-a="hoehle">Höhlenname</button></form>
 ${ein?`<div class="teams one"><section class="team t2"><h3>${k?k===1?'Einer allein reicht nicht':m==='trio'?'Zu dritt, jeder für sich':'Zu zweit, ein Team':'Die Höhle ist leer'}</h3><p>${k===3?'Poet und Ratender bekommen die Punkte zusammen, der Dritte hat den Knochen. Danach wird getauscht.':k===2?'Ihr wechselt euch als Poet ab und jagt gemeinsam Punkte.':'Ab vier Leuten spielt ihr in zwei Teams.'}</p><ul>${liste()}</ul></section>${sagt(k?'Mehr Mensch! Mehr Spiel!':SPRUCH.leer)}</div>`
 :`<div class="teams">${[0,1].map(t=>`<section class="team t${t}">${tier(t)}<h3>${TEAM[t]}</h3><ul>${liste(t)}</ul></section>`).join('')}</div>
-<div class="schiri"><p><b style="font-weight:800">Schiri</b> ${ref.length?'hat immer den Knochen:':'(wenn einer übrig ist): Tippt beim Namen auf den Doppelpfeil, bis er hier landet.'}</p><ul>${liste(2)}</ul></div>`}
+<div class="schiri"><p><b style="font-weight:800">Schiri</b> ${ref.length?'hat immer den Knochen:':L?'(zum Beispiel die Lehrkraft): Tippt beim Namen auf den Doppelpfeil, bis er hier landet. Große Gruppe? Tragt nur ein, wer dichtet. Alle anderen raten mit.':'(wenn einer übrig ist): Tippt beim Namen auf den Doppelpfeil, bis er hier landet.'}</p><ul>${liste(2)}</ul></div>`}
 <div class="opts"><fieldset><legend>Sanduhr</legend>${seg('dur',[[60,'60 s'],[90,'90 s'],[120,'120 s']],A.dur)}</fieldset>
 <fieldset><legend>So oft ist jeder Poet</legend>${seg('reps',[[1,'1-mal'],[2,'2-mal'],[3,'3-mal']],repsVon(m))}</fieldset>
-<fieldset><legend>Kartenseite</legend>${seg('side',[[0,'Fels (leicht)'],[1,'Glut (wild)'],[2,'Beide']],A.side)}</fieldset></div>
+<fieldset><legend>${L?'Karten':'Kartenseite'}</legend>${L?`<p>${KARTEN[2].length} Karten, Themen 0 bis 2.6<button class="lite" data-a="begriffe">Ansehen</button></p>`:seg('side',[[0,'Fels (leicht)'],[1,'Glut (wild)'],[2,'Beide']],A.side)}</fieldset></div>
 <div class="go"><p>${fehlt||`${z} Runden, etwa ${Math.round(z*(A.dur+60)/60)} Minuten`}</p>${ein?'':'<button class="btn alt" data-a="mischen">Teams mischen</button>'}<button class="btn alt" data-a="probe">Ton testen</button><button class="btn" data-a="start" ${fehlt?'disabled':''}>Los geht’s</button></div></div>`},
 
 board(){
@@ -490,11 +579,11 @@ ${S.m==='duo'?meme(...wahl(SPRUCH[dl],S.turns),tier(0,LAUNE[dl]),dl):gl?meme('Zw
 };
 const konfetti=()=>Array.from({length:26},(_,i)=>`<svg class="konf" viewBox="0 0 200 200" aria-hidden="true" style="left:${(i*37+5)%100}%;--x:${(i*53%160)-80}px;--w:${(i%2?1:-1)*(300+i*40)}deg;animation-delay:${i*.09}s">${i%3?`<path d="M30 40h140v120H30z" fill="${['#ee4a2f','#ffb52e','#6d2a52','#fff8e6','#0c5560'][i%5]}"/>`:'<use href="#bone"/>'}</svg>`).join('');
 const pkt=(s,dat)=>`${(s+'').replace('-','−')} ${Math.abs(s)===1?'Punkt':dat?'Punkten':'Punkte'}`;
-const zeile=(x,i)=>{const[a,b]=paar(x.c);return`<li class="ln">${x.p?gesicht(x.p):''}<div class="w"><strong>${a}</strong>${b}${x.hand?' <em>(war noch in der Hand)</em>':''}</div><div class="seg" style="--c:${{3:'#0c5560',1:'#0f2f36',0:'#5d6f6e','-1':'#c9351b'}[x.p]}">${[-1,0,1,3].map(p=>`<button data-a="wert" data-i="${i}" data-v="${p}" aria-pressed="${p===x.p}" aria-label="${a}: ${p} Punkte">${(p+'').replace('-','−')}</button>`).join('')}</div></li>`};
+const zeile=(x,i)=>{const[a,b]=paar(x.c);return`<li class="ln">${x.p?gesicht(x.p):''}<div class="w"><strong>${a}</strong>${b}${x.hand?' <em>(war noch in der Hand)</em>':''}</div><div class="seg" style="--c:${{3:L?'#1c8f4d':'#0c5560',1:L?'#151515':'#0f2f36',0:'#5d6f6e','-1':'#c9351b'}[x.p]}">${[-1,0,1,3].map(p=>`<button data-a="wert" data-i="${i}" data-v="${p}" aria-pressed="${p===x.p}" aria-label="${a}: ${p} Punkte">${(p+'').replace('-','−')}</button>`).join('')}</div></li>`};
 
 function zeige(s){
   scr=s;if(S&&!['home','setup'].includes(s)){S.ph=s;sichern()}
-  document.body.dataset.p=s;app.innerHTML=SEITE[s]();app.scrollTop=0;
+  document.body.dataset.p=s;app.innerHTML=um(SEITE[s]());app.scrollTop=0;
   if(s==='play'){spielKarte();zonen();uhr()}
   if(s==='board'){const f=app.querySelectorAll('.neu');f.forEach(e=>KLANG.klack(+e.dataset.d*.16+.6));neu.clear()}
   if(s==='end')KLANG.sieg();
@@ -502,7 +591,7 @@ function zeige(s){
 function passt(e){const h=e.parentElement;let f=Math.min(96,innerWidth*.085,h.clientHeight*.42);e.style.fontSize=f+'px';while(f>18&&(e.scrollWidth>e.clientWidth||e.offsetHeight>h.clientHeight*.62))e.style.fontSize=(f-=3)+'px'}
 function spielKarte(an){
   const k=$('#card');if(!k||!S.cur)return;const[a,b]=paar(S.cur.c),g=S.cur.got;
-  k.style.setProperty('--kb',S.cur.c[0]?'#6d2a52':'#0c5560');k.classList.toggle('got',g);
+  k.style.setProperty('--kb',['#0c5560','#6d2a52','#151515'][S.cur.c[0]]);k.classList.toggle('got',g);
   k.innerHTML=`<button class="half a" data-a="got" aria-pressed="${g}"><small>${g?'Erraten! Jetzt darfst du das Wort sagen':'1 Punkt'}</small><span class="word">${a}</span><small>${g?'Doch nicht? Nochmal tippen':'Erraten und weiter auf 3? Hier tippen'}</small></button><div class="half b"><small>3 Punkte</small><span class="word">${b}</span></div>`;
   k.querySelectorAll('.word').forEach(passt);
   if(an){k.classList.remove('in');void k.offsetWidth;k.classList.add('in')}
@@ -539,16 +628,18 @@ function stopp(){pause=true;sichern();const l=S.cards.length;
 function los(){pause=false;last=performance.now();dlg.close();wach();spielKarte();zonen()}
 function runde(){S.cards=[];S.left=S.dur*1000;S.cur=null;pause=false;tickt=0}
 const zwischen=()=>{dlg.innerHTML=`<h2>Menü</h2><div class="acts"><button class="btn" data-a="zu">Weiterspielen</button><button class="btn alt" data-a="regeln">Regeln</button><button class="btn alt" data-a="stumm">Ton ist ${laut?'an':'aus'}</button><button class="btn alt" data-a="voll">Vollbild</button>${S.done.length?'<button class="btn alt" data-a="korr">Letzte Runde korrigieren</button>':''}<button class="lite" data-a="raushier">Zur Startseite</button></div>`;if(!dlg.open)dlg.showModal()};
-const regeln=()=>{dlg.innerHTML=`<h2>So geht’s</h2>${sagt('Kurz Wort gut. Lang Wort Bonk.')}<p style="margin-top:14px">Der Poet erklärt Begriffe, darf aber nur Wörter mit einer Silbe sagen. Sein Team ruft wild durcheinander. Je mehr Karten vor Ablauf der Sanduhr erraten sind, desto besser.</p>
-<div class="bsp"><p>${stein('Urk','bumm')}<span><b>So nicht:</b> „Affen essen das gerne.“</span></p><p>${stein('Mog','cool')}<span><b>So schon:</b> „Krumm. Gelb. Der Aff mag das.“</span></p></div><h3>Punkte</h3><ul class="r"><li>Oberes Wort erraten: 1 Punkt. Unteres Wort erraten: 3 Punkte. Mehr als 3 gibt es pro Karte nie.</li><li>Ist das obere Wort erraten, kannst du den Punkt einstecken oder oben auf die Karte tippen und weiter auf 3 spielen. Brichst du dabei eine Regel, ist auch der Punkt weg.</li><li>„Weg!“ und „NÖ!“ kosten je 1 Punkt, dann kommt die nächste Karte.</li></ul>
+const begriffe=()=>{dlg.innerHTML=`<h2>Alle ${KARTEN[2].length} Karten</h2><p>Oben der 1-Punkt-Begriff, darunter der für 3 Punkte. Nur Inhalte bis zur großen Mittagspause.</p><ul class="bgr" style="margin-top:14px">${KARTEN[2].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul><div class="acts"><button class="btn" data-a="zu">Zurück</button></div>`;if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
+const regeln=()=>{dlg.innerHTML=`<h2>So geht’s</h2>${sagt(L?'Kurz Wort gut. Lang Wort: Tüt!':'Kurz Wort gut. Lang Wort Bonk.')}<p style="margin-top:14px">Der Poet erklärt Begriffe, darf aber nur Wörter mit einer Silbe sagen. Sein Team ruft wild durcheinander. Je mehr Karten vor Ablauf der Sanduhr erraten sind, desto besser.</p>
+<div class="bsp"><p>${stein('Urk','bumm')}<span><b>So nicht:</b> ${L?'„Die trägt man bei einer Panne.“':'„Affen essen das gerne.“'}</span></p><p>${stein('Mog','cool')}<span><b>So schon:</b> ${L?'„Zieh das an. Es ist grell. So sieht man dich.“':'„Krumm. Gelb. Der Aff mag das.“'}</span></p></div><h3>Punkte</h3><ul class="r"><li>Oberes Wort erraten: 1 Punkt. Unteres Wort erraten: 3 Punkte. Mehr als 3 gibt es pro Karte nie.</li><li>Ist das obere Wort erraten, kannst du den Punkt einstecken oder oben auf die Karte tippen und weiter auf 3 spielen. Brichst du dabei eine Regel, ist auch der Punkt weg.</li><li>„Weg!“ und „NÖ!“ kosten je 1 Punkt, dann kommt die nächste Karte.</li></ul>
 <h3>Verboten für den Poeten</h3><ul class="r"><li>Wörter mit mehr als einer Silbe</li><li>Wörter von der Karte, auch Teile davon, solange sie niemand geraten hat. Kleine Wörter wie „im“, „mit“ oder „auf“ sind frei.</li><li>Gesten und Vormachen</li><li>„Klingt wie“ und „reimt sich auf“</li><li>Abkürzungen und andere Sprachen</li></ul>
-<h3>Der Knochen</h3><p>Jemand aus dem anderen Team steht neben dem Poeten, liest mit und tippt bei jedem Verstoß auf NÖ!. Ist der Poet nicht einverstanden, ruft er „Stopp!“: Die Sanduhr hält an, und ihr entscheidet gemeinsam.</p>
+<h3>${L?'Das Warndreieck':'Der Knochen'}</h3><p>Jemand aus dem anderen Team steht neben dem Poeten, liest mit und tippt bei jedem Verstoß auf NÖ!. Ist der Poet nicht einverstanden, ruft er „Stopp!“: Die Sanduhr hält an, und ihr entscheidet gemeinsam.</p>
 <h3>Ende</h3><p>Waren alle Poet und beide Teams gleich oft dran, gewinnt das Team mit den meisten Punkten.</p><div class="acts"><button class="btn" data-a="zu">Verstanden</button></div>`;if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
 const dazu=nm=>{nm=nm.trim();if(!nm||A.p.length>=20)return;let u=nm,i=2;while(A.p.some(x=>x.n===u))u=nm+' '+i++;const g=t=>A.p.filter(x=>x.t===t).length;A.p.push({n:u,t:g(1)<g(0)?1:0});frisch=A.p.length-1;KLANG.plopp()};
 const neuAuf=()=>{store('aufstellung',A);zeige('setup');frisch=-1};
 
 const TU={
-  home(){zeige('home')},
+  home(){zeige('home')},begriffe,
+  modus(){modusAn(!L);if(!FEST)store('modus',L);zeige('home')},
   huch(b){KLANG.boing();const l=wahl(['schock','weint','cool','meh','schock']);b.innerHTML=tier(0,l)+`<span class="bl">${SPRUCH.tipp[stups++%5]}</span>`;b.classList.remove('huch');void b.offsetWidth;b.classList.add('huch')},setup(){zeige('setup')},regeln,
   weiter(){if(S.ph==='play'){zeige('play');stopp()}else zeige(S.ph)},
   hoehle(){const f=HOEHLE.filter(h=>!A.p.some(x=>x.n===h));dazu(f.length?mix(f)[0]:'Urk');neuAuf()},
@@ -556,7 +647,7 @@ const TU={
   raus(b){A.p.splice(b.dataset.i,1);if(A.p.length<4)A.p.forEach((x,i)=>x.t=i%2);neuAuf()},
   mischen(){const r=A.p.filter(x=>x.t===2);A.p=[...mix(A.p.filter(x=>x.t!==2)).map((x,i)=>({n:x.n,t:i%2})),...r];neuAuf()},
   dur(b){A.dur=+b.dataset.v;neuAuf()},reps(b){A.reps=+b.dataset.v;neuAuf()},side(b){A.side=+b.dataset.v;neuAuf()},
-  probe(){laut=true;store('ton',true);KLANG.horn()},start,
+  probe(){laut=true;store('ton',true);KLANG.horn()},start(){start()},
   ready(){runde();zeige('ready')},
   dreh(b){if(drehen)return;drehen=true;b.classList.add('go2');KLANG.dreh();wach();setTimeout(()=>{drehen=false;runde();zieh();last=performance.now();zeige('play')},700)},
   got(){if(pause)return;S.cur.got=!S.cur.got;if(S.cur.got)KLANG.eins();spielKarte();zonen();sichern()},
@@ -572,7 +663,7 @@ const TU={
   stumm(){laut=!laut;store('ton',laut);zwischen()},
   voll(){const d=document;try{(d.fullscreenElement||d.webkitFullscreenElement?(d.exitFullscreen||d.webkitExitFullscreen):(d.documentElement.requestFullscreen||d.documentElement.webkitRequestFullscreen)).call(d.fullscreenElement||d.webkitFullscreenElement?d:d.documentElement)?.catch?.(()=>{})}catch{}dlg.close()},
   raushier(){dlg.close();zeige('home')},ende(){zeige('end')},
-  revanche(){start()},
+  revanche(){start(true)},
   mehr(){S.turns+=S.turns/S.reps;S.reps++;zeige('board')}
 };
 function korr(){dlg.dataset.k=1;dlg.innerHTML=`<h2>Letzte Runde: ${esc(plan(S.turn-1).poet)}</h2><ul>${S.done.at(-1).map(zeile).join('')}</ul><div class="acts"><button class="btn" data-a="zu">Fertig</button></div>`}
@@ -583,8 +674,8 @@ document.addEventListener('submit',e=>{e.preventDefault();const v=$('#name').val
 document.addEventListener('dblclick',e=>e.preventDefault());
 addEventListener('resize',()=>{if(scr==='play')document.querySelectorAll('.word').forEach(passt)});
 document.fonts?.ready.then(()=>{if(scr==='play')spielKarte()});
-const boot=d=>{if(d?.scr){S=d.S;zeige(d.scr);if(d.scr==='play')stopp()}else zeige('home')};
-const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,scr}));
+const boot=d=>{modusAn(d?.scr?!!d.L:FEST||load('modus',false));if(d?.scr){S=d.S;zeige(d.scr);if(d.scr==='play')stopp()}else zeige('home')};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,scr,L}));
 if(hot?.ready)hot.ready(boot);else boot(hot?.data);
 }
 </script>
